@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Olá Mundo</string>
+    <string name="mensagem">Olá Mundo!\n\nO meu nome é José.</string>
 </resources>
